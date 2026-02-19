@@ -148,7 +148,7 @@ pip install -r requirements.txt
 ### 3️⃣ Run Streamlit App
 
 ```bash
-streamlit run app.py
+python -m streamlit run app.py
 ```
 
 ### 📌 Requirements File (requirements.txt)
@@ -175,8 +175,7 @@ This project was developed for:
 
 SIC Hackathon | Public Health & Rural Nutrition Analytics
 
-- Goal:
-To build an intelligent system that can detect malnutrition risks early and recommend nutritious dietary solutions.
+Goal: To build an intelligent system that can detect malnutrition risks early and recommend nutritious dietary solutions.
 
 ### 👨‍💻 Author
 
